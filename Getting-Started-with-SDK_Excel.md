@@ -2,7 +2,9 @@
 
 **1. Download the latest Excel release [here](https://github.com/Gcaussarieu/StructuralDesignKit_Timber/releases/tag/v0.0.1-alpha):**
 
-<img src="https://user-images.githubusercontent.com/43774443/234270653-3d7b405c-6faf-4f36-91b6-ef3452651f45.png" width="600px">
+<img src="https://github.com/user-attachments/assets/150798a3-4cfd-4649-b577-f819a2e0fe64" width="600px">
+
+
 
 **2. Open Excel and go to option:**
 
