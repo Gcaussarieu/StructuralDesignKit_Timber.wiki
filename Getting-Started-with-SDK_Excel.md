@@ -1,6 +1,6 @@
 # To start using the SDK in Excel, follow these steps:
 
-**1. Download the latest Excel release [here](https://github.com/Gcaussarieu/StructuralDesignKit_Timber/releases/tag/v0.0.1-alpha):**
+**1. Download the latest Excel release [here](https://github.com/Gcaussarieu/StructuralDesignKit_Timber/releases):**
 
 <img src="https://github.com/user-attachments/assets/150798a3-4cfd-4649-b577-f819a2e0fe64" width="600px">
 
